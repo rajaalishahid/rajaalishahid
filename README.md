@@ -99,7 +99,7 @@ Windows • Linux
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rajaalishahid&show_icons=true&theme=radical&hide_border=true"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali4156&theme=radical&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rajaalishahid&theme=radical&hide_border=true"/>
 </p>
 
 <p align="center">
