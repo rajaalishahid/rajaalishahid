@@ -53,7 +53,7 @@ I actively build real-world skills through internships, university projects, and
 # 🚩 CTF Achievements
 
 ### 🥇 StealthWorm CTF  
-Represented **Team AJK Online**  
+Represented **Team AJK **  
 🏅 Secured 9th Position  
 
 ### 🥈 Riphah University CTF  
@@ -98,12 +98,12 @@ Windows • Linux
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ali4156&show_icons=true&theme=radical&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rajaalishahid&show_icons=true&theme=radical&hide_border=true"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali4156&theme=radical&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali4156&layout=compact&theme=radical&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaalishahid&layout=compact&theme=radical&hide_border=true"/>
 </p>
 
 ---
