@@ -62,6 +62,17 @@ Secured 6th Position
 
 ---
 
+## Featured Cybersecurity Projects
+
+| Project | Focus |
+| --- | --- |
+| [Wazuh and VirusTotal](https://github.com/rajaalishahid/Wazuh-VirusTotal-Malware-Detection) | SIEM and threat intelligence lab |
+| [File Integrity Checker](https://github.com/rajaalishahid/File-Integrity-Checker) | File modification detection |
+| [Password Strength Analyzer](https://github.com/rajaalishahid/Password-Strength-Analyzer) | Password security education |
+| [SmartEdu Network Simulation](https://github.com/rajaalishahid/SmartEdu-Multi-Campus-Network-Infrastructure-Design-Simulation) | Network infrastructure design |
+
+---
+
 # 💻 University Projects
 
 ### 🏧 ATM Machine System (C++)
