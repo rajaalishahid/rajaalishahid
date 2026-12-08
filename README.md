@@ -121,9 +121,7 @@ Windows • Linux
 
 # 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajaalishahid&theme=radical"/>
-</p>
+[View my GitHub contribution activity](https://github.com/rajaalishahid#year-list)
 
 ---
 
