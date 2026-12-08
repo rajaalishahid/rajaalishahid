@@ -121,6 +121,8 @@ Windows • Linux
 
 # 📈 Contribution Graph
 
+![GitHub contribution calendar](https://ghchart.rshah.org/8b0000/rajaalishahid)
+
 [View my GitHub contribution activity](https://github.com/rajaalishahid#year-list)
 
 ---
