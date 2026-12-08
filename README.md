@@ -52,13 +52,13 @@ I actively build real-world skills through internships, university projects, and
 
 # 🚩 CTF Achievements
 
-### 🥇 StealthWorm CTF  
-Represented **Team AJK **  
-🏅 Secured 9th Position  
+### StealthWorm CTF  
+Represented **Team AJK**  
+Secured 9th Position  
 
-### 🥈 Riphah University CTF  
+### Riphah University CTF  
 Represented **Team CyberThreat**  
-🏅 Secured 6th Position  
+Secured 6th Position  
 
 ---
 
@@ -111,7 +111,7 @@ Windows • Linux
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ali4156&theme=redical"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajaalishahid&theme=radical"/>
 </p>
 
 ---
@@ -125,7 +125,7 @@ Windows • Linux
   <a href="mailto:rajaalishahid2005@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-darkred?style=for-the-badge&logo=gmail"/>
   </a>
-  <a href="https://github.com/Ali4156">
+  <a href="https://github.com/rajaalishahid">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
