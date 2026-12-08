@@ -14,6 +14,25 @@
 
 ---
 
+## Featured Projects
+
+| Project | Focus |
+| --- | --- |
+| [Personal Portfolio Website](https://rajaalishahid.github.io/) | Professional portfolio |
+| [Secure Exam System](https://github.com/rajaalishahid/Secure-Exam-System) | Django, network-restricted examinations and automatic grading |
+| [Trucking Management System](https://github.com/rajaalishahid/Trucking-Management-System-DBMS) | C#, Windows Forms and SQL Server |
+
+## Cybersecurity Labs and Projects
+
+| Project | Focus |
+| --- | --- |
+| [Wazuh and VirusTotal](https://github.com/rajaalishahid/Wazuh-VirusTotal-Malware-Detection) | SIEM and threat intelligence lab |
+| [File Integrity Checker](https://github.com/rajaalishahid/File-Integrity-Checker) | File modification detection |
+| [Password Strength Analyzer](https://github.com/rajaalishahid/Password-Strength-Analyzer) | Password security education |
+| [SmartEdu Network Simulation](https://github.com/rajaalishahid/SmartEdu-Multi-Campus-Network-Infrastructure-Design-Simulation) | Network infrastructure design |
+
+---
+
 # 🚀 Professional Summary
 
 I am a dedicated **Cyber Security student** pursuing BS Cyber Security (Expected 2028), with practical experience in network security, SIEM monitoring, penetration testing fundamentals, and competitive CTF environments.
@@ -62,18 +81,7 @@ Secured 6th Position
 
 ---
 
-## Featured Cybersecurity Projects
-
-| Project | Focus |
-| --- | --- |
-| [Wazuh and VirusTotal](https://github.com/rajaalishahid/Wazuh-VirusTotal-Malware-Detection) | SIEM and threat intelligence lab |
-| [File Integrity Checker](https://github.com/rajaalishahid/File-Integrity-Checker) | File modification detection |
-| [Password Strength Analyzer](https://github.com/rajaalishahid/Password-Strength-Analyzer) | Password security education |
-| [SmartEdu Network Simulation](https://github.com/rajaalishahid/SmartEdu-Multi-Campus-Network-Infrastructure-Design-Simulation) | Network infrastructure design |
-
----
-
-# 💻 University Projects
+## Additional Academic Projects
 
 ### 🏧 ATM Machine System (C++)
 - Account balance management  
